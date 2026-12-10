@@ -26,7 +26,7 @@ ADD --checksum=sha256:68a8133197a50beb8803f8d42f9908d1af1c5540d4bb05fdfca8c1fa47
 
 FROM shellcheck-${TARGETARCH} AS shellcheck
 
-FROM gcr.io/distroless/static-debian13:nonroot@sha256:18f4cc26c9ffa7f20a359298be7deadac5c607c8e03a02b8119f1a5fc2f82c99 AS default
+FROM gcr.io/distroless/static-debian13:nonroot@sha256:8ce6dd87e9823c5b48dcfb2c8604714ccb351ce59607327bcc4957448da279b5 AS default
 ARG TARGETARCH
 ARG VERSION
 LABEL org.opencontainers.image.source=https://github.com/stokehold/workflint \
